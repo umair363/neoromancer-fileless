@@ -1,0 +1,6 @@
+{
+  "model": "LSTM",
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "auc_roc": 1.0
+}
